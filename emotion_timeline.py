@@ -54,6 +54,8 @@ def load_emotion_model():
     """
     try:
         from deepface import DeepFace
+import utils.transport
+import utils.session
         return DeepFace, "deepface"
     except ImportError:
         pass
